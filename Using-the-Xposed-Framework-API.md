@@ -45,5 +45,4 @@ If you want to support **ROMs before Lollipop**, you can only use API version 53
 On http://api.xposed.info, you can find the Javadoc for the Xposed Framework API.
 
 If you want to make sure that zip releases or API jars were indeed created by me (rovo89), verify the .asc files with GnuPG.  
-My [master key](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0xE82F08717235F333) has the fingerprint `0DC8 2B3E B1C4 6D48 33B4  C434 E82F 0871 7235 F333` (short notation: `7235F333`).  
-Releases are signed with the subkey `852109AA`.
+My [master key](https://pgp.mit.edu/pks/lookup?op=vindex&fingerprint=on&exact=on&search=0xE82F08717235F333) has the fingerprint `0DC8 2B3E B1C4 6D48 33B4  C434 E82F 0871 7235 F333` (short notation: `7235F333`). Releases are signed with the subkey `852109AA`.
