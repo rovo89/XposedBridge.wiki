@@ -11,7 +11,7 @@ repositories {
 }
 
 dependencies {
-    provided 'de.robv.android.xposed:api:81'
+    provided 'de.robv.android.xposed:api:82'
 }
 ```
 
@@ -21,8 +21,8 @@ In most cases, the `repositories` block already exists, and there are usually so
 
 There is also documentation available for the API (see below). Unfortunately, I didn't find any good way to enable automatic download of the API sources, except using *both* of these lines:
 ```gradle
-provided 'de.robv.android.xposed:api:81'
-provided 'de.robv.android.xposed:api:81:sources'
+provided 'de.robv.android.xposed:api:82'
+provided 'de.robv.android.xposed:api:82:sources'
 ```
 
 The way Gradle caches the files, Android Studio will set up the second jar as source for the first one automatically. Better recommendations are welcome!
@@ -35,7 +35,9 @@ I recommend putting the files into a subdirectory called `lib`. **Don't put them
 Now right-click the `api-XX.jar` file and select `Build Path -> Add to Build Path`. That's it! Now you can also add a source assignment (from the `api-XX-sources.jar` file) in order to see the documentation directly in Eclipse.
 
 # API versions
-Generally, the API version equals the Xposed version that it was built on. However, only some framework changes actually result in API changes, as you can see in the [change log](https://raw.githubusercontent.com/rovo89/XposedBridge/art/app/doclib/api/changelog.txt). I only publish a new API version when there were API changes, and I try to keep them compatible with existing modules as good as possible. So when you build a module with API version 81, it will most likely also work with Xposed version 90.
+[![Latest API version badge](https://img.shields.io/bintray/v/rovo89/de.robv.android.xposed/api.svg?label=Latest%20API%20version:&maxAge=21600)](https://bintray.com/rovo89/de.robv.android.xposed/api/_latestVersion)
+
+Generally, the API version equals the Xposed version that it was built on. However, only some framework changes actually result in API changes, as you can see in the [change log](https://raw.githubusercontent.com/rovo89/XposedBridge/art/app/doclib/api/changelog.txt). I only publish a new API version when there were API changes, and I try to keep them compatible with existing modules as good as possible. So when you build a module with API version 82, it will most likely also work with Xposed version 90.
 
 I always recommend that end-users use the latest Xposed version, so there's nothing wrong with using the [highest API version](https://bintray.com/rovo89/de.robv.android.xposed/api/_latestVersion) that's available. **You should usually set the `xposedminversion` in your `AndroidManifest.xml` to the API version that you use.** If you depend on a framework change that didn't cause an API change (e.g. because a certain bug has been fixed), feel free to set you `xposedminversion` to the least Xposed version that your module requires.
 
