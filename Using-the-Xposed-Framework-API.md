@@ -27,6 +27,8 @@ provided 'de.robv.android.xposed:api:82:sources'
 
 The way Gradle caches the files, Android Studio will set up the second jar as source for the first one automatically. Better recommendations are welcome!
 
+> Please make sure to **disable Instant Run** (File -> Settings -> Build, Execution, Deployment -> Instant Run), otherwise your classes aren't included directly in the APK, but loaded via a stub application which Xposed can't handle.
+
 # Eclipse
 In Eclipse, you have to download the jar manually from here: https://jcenter.bintray.com/de/robv/android/xposed/api/
 
